@@ -1,0 +1,23 @@
+{
+  "name": "Skull Graves",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "z78mjQjH",
+      "slug": "skull-graves",
+      "versionId": "fALQf0wF",
+      "versionNumber": "1.21.1-1.0.0-neoforge",
+      "filename": "skullgraves-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/z78mjQjH/versions/fALQf0wF/skullgraves-1.0.0.jar",
+      "sha1": "242ff32898d2a770d66680112af873aa213e62e8",
+      "sha512": "512e22fa247db59e3efbe0def8a743a37c25fb5972f3c89fdfd69e3dc90096574a5c8cc2c65f45bee4f157632f00afacc4b5a0e94b0de636326dcb405ea9d375",
+      "fileSize": 216352
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

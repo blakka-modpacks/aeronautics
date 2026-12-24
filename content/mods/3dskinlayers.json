@@ -1,0 +1,23 @@
+{
+  "name": "3D Skin Layers",
+  "side": "client",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "zV5r3pPn",
+      "slug": "3dskinlayers",
+      "versionId": "OoBtZ9io",
+      "versionNumber": "1.12.0",
+      "filename": "skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/zV5r3pPn/versions/OoBtZ9io/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+      "sha1": "622a10b253360e032aacfc8fef2cab161547b737",
+      "sha512": "b214afd0fefb5253b1324e9f6668793fa296e5b44e35bf52645c1eb6db8f852fecc625e55780cd76e5b6cf998c848bce603b2c8dabb5c455d02a3fab81c2ddd9",
+      "fileSize": 1905793
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

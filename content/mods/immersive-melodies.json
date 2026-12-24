@@ -1,0 +1,23 @@
+{
+  "name": "Immersive Melodies",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "TaSmHw8V",
+      "slug": "immersive-melodies",
+      "versionId": "crGElCJr",
+      "versionNumber": "0.8.6+1.21.1",
+      "filename": "immersive_melodies-neoforge-0.8.6+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/TaSmHw8V/versions/crGElCJr/immersive_melodies-neoforge-0.8.6%2B1.21.1.jar",
+      "sha1": "96d18828fa90ee94d7befcd688d496dc3662896f",
+      "sha512": "7497113797065fd733bc07e29e485188d2a44f7ae7a14bbee46619d9089e70533607b02ce96469dffbbbbc6e062b078614ecaba31fa8371c2d160fb0ded38925",
+      "fileSize": 5573555
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

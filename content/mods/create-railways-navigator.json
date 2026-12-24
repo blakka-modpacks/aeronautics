@@ -1,0 +1,23 @@
+{
+  "name": "Create Railways Navigator",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Dq3STxps",
+      "slug": "create-railways-navigator",
+      "versionId": "yutkbx5l",
+      "versionNumber": "0.10.1-beta+1.21.1-neoforge",
+      "filename": "createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Dq3STxps/versions/yutkbx5l/createrailwaysnavigator-0.10.1-beta%2Bmc1.21.1-neoforge.jar",
+      "sha1": "aa3e6b60b89a29aefd0a9bb9781195f71affdbb5",
+      "sha512": "a8382196254eb9ec60c2eaacdd7519c715e925222c4f938db0ebad18644a1e7e798b02605c81a19d3daff2ec5c63c0f0d018362002cd948f90f47c07e7a46ee5",
+      "fileSize": 4677603
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

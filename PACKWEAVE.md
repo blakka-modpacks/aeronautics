@@ -1,0 +1,105 @@
+# aeronautics
+
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 97 mods
+
+## Contents
+
+- [3D Skin Layers](https://modrinth.com/project/3dskinlayers) `1.12.0`
+- [Aeronautics Camera Sync](https://modrinth.com/project/aero_cam_sync) `1.4.0`
+- [Aeronautics Player Tilt](https://modrinth.com/project/aero-player-tilt) `0.3.3`
+- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.6`
+- [AppleSkin](https://modrinth.com/project/appleskin) `3.0.9+mc1.21`
+- [Architectury API](https://modrinth.com/project/architectury-api) `13.0.12+neoforge`
+- [Better Block Entities](https://modrinth.com/project/better-block-entities) `1.3.4+mc1.21.1`
+- [Brewin' And Chewin'](https://modrinth.com/project/brewin-and-chewin) `4.5.0+1.21.1-neoforge`
+- [Chef's Delight - Farmer's Delight Villagers](https://modrinth.com/project/chefs-delight) `1.0.6-neoforge-1.21.1`
+- [Climbable Ropes for Create Aeronautics](https://modrinth.com/project/create-aeronautics-climbable-rope) `2.2.3`
+- [Cloth Config API](https://modrinth.com/project/cloth-config) `15.0.166+neoforge`
+- [Copycats+ aeronautics weight](https://modrinth.com/project/copycats-plus-aeronautics-weight) `1.1.1`
+- [Cosmetic Armor Reworked Forked](https://modrinth.com/project/cosmetic-armor-reworked-forked) `1.21.1-0.0.4`
+- [Create](https://modrinth.com/project/create) `6.0.10+mc1.21.1`
+- [Create Aeronautics](https://modrinth.com/project/create-aeronautics) `1.3.3+mc1.21.1`
+- [Create Aeronautics Lift Patch](https://modrinth.com/project/create-aeronautics-lift-patch) `1.1.0`
+- [Create Aeronautics Paddlewheels](https://modrinth.com/project/create-aeronautics-paddlewheels) `1.0.0.7`
+- [Create Aeronautics: Transmission & Linkage](https://modrinth.com/project/create-aeronautics-transmission-linkage) `0.2.9`
+- [Create Aeronautics: Weight](https://modrinth.com/project/create-aeronautics-weight) `1.2.1`
+- [Create Big Cannons](https://modrinth.com/project/create-big-cannons) `5.11.7`
+- [Create Deco](https://modrinth.com/project/create-deco) `2.1.3`
+- [Create Nuclear](https://modrinth.com/project/createnuclear) `2.0.2`
+- [Create Offroad: Narrow Roads](https://modrinth.com/project/create-offroad-narrow-roads) `0.5.1`
+- [Create Positional](https://modrinth.com/project/createpositional) `1.0.0+1.21.1`
+- [Create Propulsion: Simulated](https://modrinth.com/project/create-propulsion-simulated) `2.1`
+- [Create Railways Navigator](https://modrinth.com/project/create-railways-navigator) `0.10.1-beta+1.21.1-neoforge`
+- [Create Slice & Dice](https://modrinth.com/project/slice-and-dice) `4.3.4`
+- [Create: Additional Logistics](https://modrinth.com/project/create-additional-logistics) `1.4.5`
+- [Create: Aeroworks](https://modrinth.com/project/create-aeroworks) `1.5.0+mc1.21.1`
+- [Create: Coasters Simulated](https://modrinth.com/project/create-coasters-simulated) `0.1.6`
+- [Create: Connected](https://modrinth.com/project/create-connected) `1.3.4-mc1.21.1`
+- [Create: Copycats+](https://modrinth.com/project/copycats) `3.0.11+mc.1.21.1-neoforge`
+- [Create: Design n' Decor](https://modrinth.com/project/create-design-n-decor) `2.2b`
+- [Create: Diesel Generators](https://modrinth.com/project/create-diesel-generators) `1.21.1-1.3.16`
+- [Create: Dragons Plus](https://modrinth.com/project/create-dragons-plus) `1.11.9`
+- [Create: Enchantment Industry](https://modrinth.com/project/create-enchantment-industry) `2.5.4b`
+- [Create: Interiors](https://modrinth.com/project/interiors) `0.6.1`
+- [Create: Loconautics](https://modrinth.com/project/loconautics) `0.1.4BETA`
+- [Create: Numismatics](https://modrinth.com/project/numismatics) `1.1.0+neoforge-mc1.21.1`
+- [Create: Power Grid](https://modrinth.com/project/power-grid) `0.6.2`
+- [Create: Power Loader](https://modrinth.com/project/create-power-loader) `2.0.5-mc1.21.1`
+- [Create: Radars](https://modrinth.com/project/create-radars) `5.1.3-1.21.1`
+- [Create: Tracks+](https://modrinth.com/project/create-tracks-plus) `1.0.5`
+- [Curios API](https://modrinth.com/project/curios) `9.6.1+1.21.1`
+- [Delight Lib](https://modrinth.com/project/delight-lib) `26.05.18-1.21-neoforge`
+- [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.4.1-1.21.1`
+- [DragonLib](https://modrinth.com/project/dragonlib) `3.1.0-beta.2+1.21.1-neoforge`
+- [Drive-By-Wire with Sable](https://modrinth.com/project/drive-by-wire-sable) `0.3.0`
+- [Drive-By-Wire:Typewriter](https://modrinth.com/project/drive-by-wiretypewriter) `1.2.0`
+- [Dungeon's Delight](https://modrinth.com/project/dungeons_delight) `1.5.3`
+- [EMI](https://modrinth.com/project/emi) `1.1.24+1.21.1+neoforge`
+- [EMI Enchanting](https://modrinth.com/project/emi-enchanting) `0.1.2+1.21+neoforge`
+- [EMI Loot](https://modrinth.com/project/emi-loot) `0.7.10+1.21+neoforge`
+- [EMIffect](https://modrinth.com/project/emiffect) `2.1.6+mc1.21.1`
+- [End Remastered](https://modrinth.com/project/endrem) `6.3.0`
+- [Entity Culling](https://modrinth.com/project/entityculling) `1.12.3`
+- [Farmer's Delight](https://modrinth.com/project/farmers-delight) `1.21.1-1.3.4`
+- [Fast Noise](https://modrinth.com/project/zfastnoise) `1.0.13+1.21.1+neoforge`
+- [FerriteCore](https://modrinth.com/project/ferrite-core) `7.0.3-neoforge`
+- [Fzzy Config](https://modrinth.com/project/fzzy-config) `0.7.7+fix1+1.21+neoforge`
+- [Geckolib](https://modrinth.com/project/geckolib) `4.9.6`
+- [ImmediatelyFast](https://modrinth.com/project/immediatelyfast) `1.6.15+1.21.1-neoforge`
+- [Immersive Melodies](https://modrinth.com/project/immersive-melodies) `0.8.6+1.21.1`
+- [Immersive Paintings](https://modrinth.com/project/immersive-paintings) `0.8.2+1.21.1`
+- [Just Enough Items (JEI)](https://modrinth.com/project/jei) `19.76.1.484`
+- [Kotlin for Forge](https://modrinth.com/project/kotlin-for-forge) `5.13.0`
+- [LambDynamicLights - Dynamic Lights](https://modrinth.com/project/lambdynamiclights) `4.8.12+1.21.1`
+- [Lithium](https://modrinth.com/project/lithium) `mc1.21.1-0.15.4-neoforge`
+- [Lodestone](https://modrinth.com/project/lodestonelib) `1.8.2`
+- [MapSyncer-for-XaeroWorldmap](https://modrinth.com/project/mapsyncer-for-xaeroworldmap) `v1.0.5-neoforge-1.21`
+- [MezzConfig](https://modrinth.com/project/mezzconfig) `0.7.4`
+- [Miner's Delight](https://modrinth.com/project/miners-delight) `1.4.5`
+- [ModernFix](https://modrinth.com/project/modernfix) `5.28.0+mc1.21.1`
+- [Moonlight Lib](https://modrinth.com/project/moonlight) `1.21.1-3.9.6`
+- [More Culling](https://modrinth.com/project/moreculling) `1.0.11`
+- [More Delight (for Farmer's Delight)](https://modrinth.com/project/more-delight) `26.05.20a-1.21-neoforge`
+- [Not Enough Animations](https://modrinth.com/project/not-enough-animations) `1.12.8`
+- [Ocean's Delight](https://modrinth.com/project/oceans-delight) `1.0.4`
+- [oωo (owo-lib)](https://modrinth.com/project/owo-lib) `0.12.15.6-beta.1+1.21`
+- [Packet Fixer](https://modrinth.com/project/packet-fixer) `3.3.1`
+- [Particle Core](https://modrinth.com/project/particle-core) `0.3.3+1.21+neoforge`
+- [Ritchie's Projectile Library](https://modrinth.com/project/rpl) `2.1.2`
+- [RunicLib](https://modrinth.com/project/runiclib) `5.0.7`
+- [Rustic Delight](https://modrinth.com/project/rustic-delight) `1.7.1`
+- [Sable](https://modrinth.com/project/sable) `2.0.6+mc1.21.1`
+- [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.22`
+- [Skull Graves](https://modrinth.com/project/skull-graves) `1.21.1-1.0.0-neoforge`
+- [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.12-neoforge`
+- [Steam 'n' Rails Neoforge](https://modrinth.com/project/create-steam-n-rails-1.21.1) `0.2.1+neoforge-mc1.21.1`
+- [Storage Delight](https://modrinth.com/project/storage-delight) `26.09.17-1.21-neoforge`
+- [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.6`
+- [Supplementaries Squared](https://modrinth.com/project/supplementaries-squared) `1.21-1.2.18`
+- [TerraBlender](https://modrinth.com/project/terrablender) `4.1.0.8`
+- [Xaero's Minimap](https://modrinth.com/project/xaeros-minimap) `neoforge-1.21.1-26.6.0`
+- [Xaero's World Map](https://modrinth.com/project/xaeros-world-map) `neoforge-1.21.1-1.47.0`
+- [YUNG's API](https://modrinth.com/project/yungs-api) `1.21.1-NeoForge-5.1.9`
+- [YUNG's Cave Biomes](https://modrinth.com/project/yungs-cave-biomes) `1.21.1-NeoForge-3.1.1`
+
+_Generated by packweave._

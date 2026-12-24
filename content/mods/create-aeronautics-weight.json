@@ -1,0 +1,23 @@
+{
+  "name": "Create Aeronautics: Weight",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "XVgQexgC",
+      "slug": "create-aeronautics-weight",
+      "versionId": "A51l585y",
+      "versionNumber": "1.2.1",
+      "filename": "weight-1.2.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/XVgQexgC/versions/A51l585y/weight-1.2.1.jar",
+      "sha1": "7fd40325e85505672c37bd41d0d15cc91269abae",
+      "sha512": "b4514391814f2be740f64b4cdbcfb107a4dba453930d9b1e731329e17d5184a8bfef30c3adf139591a2776e25968b7598399628e7ddba7d69ea107f8aff3b891",
+      "fileSize": 58656
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

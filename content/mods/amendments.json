@@ -1,0 +1,23 @@
+{
+  "name": "Amendments",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "6iTJugQR",
+      "slug": "amendments",
+      "versionId": "DrinyXMY",
+      "versionNumber": "1.21-2.3.6",
+      "filename": "amendments-1.21-2.3.6-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/6iTJugQR/versions/DrinyXMY/amendments-1.21-2.3.6-neoforge.jar",
+      "sha1": "c48dd5fccabf4089ac43767b5efc0575456c35d5",
+      "sha512": "483b35d05e978ebcad16d9e524fea6cde221665e2c260af690003159fed3802e4b6a8ada564a2ca0c8ce33b2a9beb9ec3878766f83ffcfe4f63523fd32e4d1c1",
+      "fileSize": 1252869
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

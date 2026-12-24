@@ -1,0 +1,23 @@
+{
+  "name": "Create: Tracks+",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "E8eHF2Yl",
+      "slug": "create-tracks-plus",
+      "versionId": "cju2ayQC",
+      "versionNumber": "1.0.5",
+      "filename": "tracks_plus-1.0.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/E8eHF2Yl/versions/cju2ayQC/tracks_plus-1.0.5.jar",
+      "sha1": "87f72a49f53d7cf4202a11e4fc68f9bd18ab2c38",
+      "sha512": "69f8d8cf46ed16cd9b567e3e12a1f07b94dded56a5d236efec13088960dbc1453acbd48811ad620223a923311b53d73cf1ba0a85a0baebacd1c4a6c16c048ab7",
+      "fileSize": 610174
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

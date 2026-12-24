@@ -1,0 +1,23 @@
+{
+  "name": "MapSyncer-for-XaeroWorldmap",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "AW5A8Q2T",
+      "slug": "mapsyncer-for-xaeroworldmap",
+      "versionId": "Ch8qyGPb",
+      "versionNumber": "v1.0.5-neoforge-1.21",
+      "filename": "mapsyncer-1.0.5-neoforge-1.21.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/AW5A8Q2T/versions/Ch8qyGPb/mapsyncer-1.0.5-neoforge-1.21.jar",
+      "sha1": "485c05860a037e76bf143ffda9362de00b386ce0",
+      "sha512": "7ad0919d93bb184a87fec80fbf62d424890a8f756f0b9f6a52f7c2b91ff075e49c25fe80fd850762866cc4ae036a4c313b7a399d53711c194f2b40042323005b",
+      "fileSize": 625758
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

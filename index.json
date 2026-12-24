@@ -1,0 +1,1284 @@
+{
+  "files": [
+    {
+      "path": "content/mods/3dskinlayers.json",
+      "sha1": "3462a25381af37d7ed9a1a924d6148575d34b5b0"
+    },
+    {
+      "path": "content/mods/aero-player-tilt.json",
+      "sha1": "caa882e212be0cf1409e8ae5ad03a92c49136da9"
+    },
+    {
+      "path": "content/mods/aero_cam_sync.json",
+      "sha1": "4e79268b2e1cf06a0d99961824e070e85ab2ab25"
+    },
+    {
+      "path": "content/mods/amendments.json",
+      "sha1": "ae08be312745c4e77976295b8aa15da4365a6d72"
+    },
+    {
+      "path": "content/mods/appleskin.json",
+      "sha1": "0d7464a310020b7a0ce306927a2f66e63abf2d6b"
+    },
+    {
+      "path": "content/mods/architectury-api.json",
+      "sha1": "96a919877c66509826370b8068bfafa6d424c3c4"
+    },
+    {
+      "path": "content/mods/better-block-entities.json",
+      "sha1": "b0ecdf5482e7f9b37eb54377f28501eb3c319728"
+    },
+    {
+      "path": "content/mods/brewin-and-chewin.json",
+      "sha1": "6f3ccdf62f236c84f5a86723dc59b411a4960b34"
+    },
+    {
+      "path": "content/mods/chefs-delight.json",
+      "sha1": "bcc428a635996bbb48bfb16bf4cf3124347de82c"
+    },
+    {
+      "path": "content/mods/cloth-config.json",
+      "sha1": "68a8b99f099bef97a5b04e687c4f331ce3f84e05"
+    },
+    {
+      "path": "content/mods/copycats-plus-aeronautics-weight.json",
+      "sha1": "fdd547b247ad2a36100b10237290774c6e69f4de"
+    },
+    {
+      "path": "content/mods/copycats.json",
+      "sha1": "0175e9566c43eb1ddf4060908a545f8efd2261eb"
+    },
+    {
+      "path": "content/mods/cosmetic-armor-reworked-forked.json",
+      "sha1": "829a7093ff584b789fb58cfa36c3f26fa262afc0"
+    },
+    {
+      "path": "content/mods/create-additional-logistics.json",
+      "sha1": "e7bf093841e073474ffe084b7e40a1adc9bd5e49"
+    },
+    {
+      "path": "content/mods/create-aeronautics-climbable-rope.json",
+      "sha1": "2932e3f54cefc598caf6c6029cdcdda00fd9c728"
+    },
+    {
+      "path": "content/mods/create-aeronautics-lift-patch.json",
+      "sha1": "49f86c9708eb55319b8521d687583416714079b3"
+    },
+    {
+      "path": "content/mods/create-aeronautics-paddlewheels.json",
+      "sha1": "745842bc55b04f9cbe96ecaf61e067fb22fa3cf8"
+    },
+    {
+      "path": "content/mods/create-aeronautics-transmission-linkage.json",
+      "sha1": "b84814ac5a1b11628c91a3d3ac988b58a569e7a3"
+    },
+    {
+      "path": "content/mods/create-aeronautics-weight.json",
+      "sha1": "29345dc29569f9bd22069ba177b0fcb7b0d99e20"
+    },
+    {
+      "path": "content/mods/create-aeronautics.json",
+      "sha1": "a037e9c6f8c5885625c5cbab4d3fbfde269e8784"
+    },
+    {
+      "path": "content/mods/create-aeroworks.json",
+      "sha1": "a208e16ae15db7fddc4bb751ea9ba6cae496e383"
+    },
+    {
+      "path": "content/mods/create-big-cannons.json",
+      "sha1": "3339d3114aba34dcb50f3e9e49e3e612f885f6ae"
+    },
+    {
+      "path": "content/mods/create-coasters-simulated.json",
+      "sha1": "9484a9e6e7f1d49a6f72e535513e82563ad6528e"
+    },
+    {
+      "path": "content/mods/create-connected.json",
+      "sha1": "ed60dffc8aa0921aa75ed0ec7af5e965ac8ef90a"
+    },
+    {
+      "path": "content/mods/create-deco.json",
+      "sha1": "4a67fcb34d95337dc9bf7634e5c92de94c5dc269"
+    },
+    {
+      "path": "content/mods/create-design-n-decor.json",
+      "sha1": "0815066a9c374ff3d7cbac26e84e735b7784342d"
+    },
+    {
+      "path": "content/mods/create-diesel-generators.json",
+      "sha1": "63dd9eb79bfea9a4e87fa50c03a90316e24c02ad"
+    },
+    {
+      "path": "content/mods/create-dragons-plus.json",
+      "sha1": "709bf715c2243cfd4774a6ea57c80416acb3c31e"
+    },
+    {
+      "path": "content/mods/create-enchantment-industry.json",
+      "sha1": "56fe4d91da3c73453c1c7dbc61f8287325437af5"
+    },
+    {
+      "path": "content/mods/create-offroad-narrow-roads.json",
+      "sha1": "64bc9da6e7d69cb3f0e8ee0884425da03a3d1f8e"
+    },
+    {
+      "path": "content/mods/create-power-loader.json",
+      "sha1": "d008618769e085b05301d883279cbccd9835fcb1"
+    },
+    {
+      "path": "content/mods/create-propulsion-simulated.json",
+      "sha1": "758f48eb1dcebc3e7509a1cb6172afc779b15008"
+    },
+    {
+      "path": "content/mods/create-radars.json",
+      "sha1": "e7efe5a11afbe629726b1d0fab9094587a88cf4b"
+    },
+    {
+      "path": "content/mods/create-railways-navigator.json",
+      "sha1": "34b0c594736160f794e2725ebe65b7d5f7d67528"
+    },
+    {
+      "path": "content/mods/create-steam-n-rails-1-21-1.json",
+      "sha1": "e5103944c5df0c86ecb409a887a669d3b842faee"
+    },
+    {
+      "path": "content/mods/create-tracks-plus.json",
+      "sha1": "9a6f2d2c96efc549b3197e64f13449946c2e5253"
+    },
+    {
+      "path": "content/mods/create.json",
+      "sha1": "59306ccb1b205674e2155d207dd5b4ca646a73a2"
+    },
+    {
+      "path": "content/mods/createnuclear.json",
+      "sha1": "0e7d4259c94a41ecbe010d0ac546a1620414f47b"
+    },
+    {
+      "path": "content/mods/createpositional.json",
+      "sha1": "4ca8379175cb42ae40c0ae41f011f61a6745ade1"
+    },
+    {
+      "path": "content/mods/curios.json",
+      "sha1": "e94fa280785753b98bcab1c7405f752ec46ee64a"
+    },
+    {
+      "path": "content/mods/delight-lib.json",
+      "sha1": "10ecff1d21b031e5be578422301f9a5bdbed66cb"
+    },
+    {
+      "path": "content/mods/distanthorizons.json",
+      "sha1": "932d160e4a91537f999faafbfe81f02bfa9495aa"
+    },
+    {
+      "path": "content/mods/dragonlib.json",
+      "sha1": "64eefb5800ba086f6316259e90e38f38dff17431"
+    },
+    {
+      "path": "content/mods/drive-by-wire-sable.json",
+      "sha1": "e1e17b817df8326780e83ffdb888b61ccea22cc9"
+    },
+    {
+      "path": "content/mods/drive-by-wiretypewriter.json",
+      "sha1": "7eff1427e756d1b2128cd91320e8165bf31df9b6"
+    },
+    {
+      "path": "content/mods/dungeons_delight.json",
+      "sha1": "41fae96c76236e77a72f0acafcb13e0dd4fce734"
+    },
+    {
+      "path": "content/mods/emi-enchanting.json",
+      "sha1": "84a2109c6a1979924d9033ec7bc88b39dabe8bd7"
+    },
+    {
+      "path": "content/mods/emi-loot.json",
+      "sha1": "624b65c3a73c7da3144808ad50150acf815e67b1"
+    },
+    {
+      "path": "content/mods/emi.json",
+      "sha1": "b40e8972371b43ecd014d391a67cf3c8ffab7671"
+    },
+    {
+      "path": "content/mods/emiffect.json",
+      "sha1": "2a0b1e79228084a3b0b71a38af4671d9fbbfddea"
+    },
+    {
+      "path": "content/mods/endrem.json",
+      "sha1": "8ebeddbff89a65145f3a25fdad5d8ff1c55e10a9"
+    },
+    {
+      "path": "content/mods/entityculling.json",
+      "sha1": "e53a392ca058102ba1427b430085d93410c2ba9d"
+    },
+    {
+      "path": "content/mods/farmers-delight.json",
+      "sha1": "caf640176736a061c616ae0b5765a4a2fc54c5b9"
+    },
+    {
+      "path": "content/mods/ferrite-core.json",
+      "sha1": "29f87c9a4280abe96b7c7266488d2d4cf323be15"
+    },
+    {
+      "path": "content/mods/fzzy-config.json",
+      "sha1": "11807421ffcc6dd2032b60cf616247809838d793"
+    },
+    {
+      "path": "content/mods/geckolib.json",
+      "sha1": "6036d90ee5da4204f83f9108bfe089f3682d5df3"
+    },
+    {
+      "path": "content/mods/immediatelyfast.json",
+      "sha1": "8ea44c8c26d81a40ea6f1394d5874f84a975b4ab"
+    },
+    {
+      "path": "content/mods/immersive-melodies.json",
+      "sha1": "1474432b9e8a99141f89b81c41a7c9cb866b2935"
+    },
+    {
+      "path": "content/mods/immersive-paintings.json",
+      "sha1": "aa493003792606cdeec0ddabde61edfa28deee64"
+    },
+    {
+      "path": "content/mods/interiors.json",
+      "sha1": "e19c760e4ab8c1bfe66b4266574dbfac4f5090b2"
+    },
+    {
+      "path": "content/mods/jei.json",
+      "sha1": "70bb2c88dbcfc32723f8300e53aa3d445bc49b82"
+    },
+    {
+      "path": "content/mods/kotlin-for-forge.json",
+      "sha1": "915e47e2d2b01b0bf3370f66992e08dcba828acb"
+    },
+    {
+      "path": "content/mods/lambdynamiclights.json",
+      "sha1": "2991b46b82a9571bfad6388db63d81fbf49ac1e1"
+    },
+    {
+      "path": "content/mods/lithium.json",
+      "sha1": "51309bafcbab940efe3f2100171a6f673f901d90"
+    },
+    {
+      "path": "content/mods/loconautics.json",
+      "sha1": "dea136233d8b63dea176f173a25422184f475f43"
+    },
+    {
+      "path": "content/mods/lodestonelib.json",
+      "sha1": "bf4be9e780f868d203aa0f0c143d08cef22e6891"
+    },
+    {
+      "path": "content/mods/mapsyncer-for-xaeroworldmap.json",
+      "sha1": "c70b3f68a9f46549534cf2c07d462427d223e8f5"
+    },
+    {
+      "path": "content/mods/mezzconfig.json",
+      "sha1": "c81354fe6e2fd837e74d14d12e4c575773d821e7"
+    },
+    {
+      "path": "content/mods/miners-delight.json",
+      "sha1": "ce2c53d3f9f039ab7bd6781d41a250b9d15377de"
+    },
+    {
+      "path": "content/mods/modernfix.json",
+      "sha1": "b736badd55516e3e9c8e26f2e9110d658f362644"
+    },
+    {
+      "path": "content/mods/moonlight.json",
+      "sha1": "98d0d3312823ac1906be19151e04593e20dda35b"
+    },
+    {
+      "path": "content/mods/more-delight.json",
+      "sha1": "b836926e4a7ed4b66d637006030563e8c3342839"
+    },
+    {
+      "path": "content/mods/moreculling.json",
+      "sha1": "976fac11a5ac852f594b5fca3f9089173966d4c5"
+    },
+    {
+      "path": "content/mods/not-enough-animations.json",
+      "sha1": "31d0a794fb9edf7b35f374941c7acfcbfacdd3c2"
+    },
+    {
+      "path": "content/mods/numismatics.json",
+      "sha1": "a375748891d53ab52343e1a2dbdb082298ec6806"
+    },
+    {
+      "path": "content/mods/oceans-delight.json",
+      "sha1": "99226a6907e829ce9af4a082ce099f483cd7601d"
+    },
+    {
+      "path": "content/mods/owo-lib.json",
+      "sha1": "491f9e1648903d2bc86e9c4ace3f6f3a2f57d3bc"
+    },
+    {
+      "path": "content/mods/packet-fixer.json",
+      "sha1": "3e70a0817b2ce0856233a01ca1123548f2091107"
+    },
+    {
+      "path": "content/mods/particle-core.json",
+      "sha1": "f6b3d77d4b808bfa9fe591e3a8fd3967b1c1d87a"
+    },
+    {
+      "path": "content/mods/power-grid.json",
+      "sha1": "0adef63a93fe0eaa04f8721427c8b2c55730400a"
+    },
+    {
+      "path": "content/mods/rpl.json",
+      "sha1": "6bac3cf25fcd62c36e45cf1456ee3988783570f0"
+    },
+    {
+      "path": "content/mods/runiclib.json",
+      "sha1": "5ee54a75f9e2deacb3637eb91d86d4b4b5e48d7e"
+    },
+    {
+      "path": "content/mods/rustic-delight.json",
+      "sha1": "79d07f95581a4be1c25e6a0f12089ec9c05e107c"
+    },
+    {
+      "path": "content/mods/sable.json",
+      "sha1": "7051e8ffa7e304737a59dfe62b7ff0ff51ba6f3c"
+    },
+    {
+      "path": "content/mods/simple-voice-chat.json",
+      "sha1": "2da4c4ad4081e917adf50cae3c7e43b807a34273"
+    },
+    {
+      "path": "content/mods/skull-graves.json",
+      "sha1": "e820cf25422dbd8f2aac96752e7f4c03af87b4d0"
+    },
+    {
+      "path": "content/mods/slice-and-dice.json",
+      "sha1": "552ab5e0c725aaba692c928e3d7bb145b2a3e670"
+    },
+    {
+      "path": "content/mods/sodium.json",
+      "sha1": "a0565d79618bb5da2357a5092e5e88f76c7b6edb"
+    },
+    {
+      "path": "content/mods/storage-delight.json",
+      "sha1": "b138f8a1c9fd6d947cad4e7b840427070b5d4de5"
+    },
+    {
+      "path": "content/mods/supplementaries-squared.json",
+      "sha1": "d0326d1ed1f9ba292fcfc69778ac9139787df08a"
+    },
+    {
+      "path": "content/mods/supplementaries.json",
+      "sha1": "02133c09d69dd860f1888e5f017fba6efc9f1d0b"
+    },
+    {
+      "path": "content/mods/terrablender.json",
+      "sha1": "fb1f87c1838e8e692bb96ec1005d308c85bfcced"
+    },
+    {
+      "path": "content/mods/xaeros-minimap.json",
+      "sha1": "1b13e2f1961c715ee8498afa8bebe6319ea4cbef"
+    },
+    {
+      "path": "content/mods/xaeros-world-map.json",
+      "sha1": "603ecaa569cab21eba444970147177137de4ddcf"
+    },
+    {
+      "path": "content/mods/yungs-api.json",
+      "sha1": "af41cef5298c1f135ab38efd7d14659f9221e15f"
+    },
+    {
+      "path": "content/mods/yungs-cave-biomes.json",
+      "sha1": "851ff687505f962af8c22d92fccceb194019586a"
+    },
+    {
+      "path": "content/mods/zfastnoise.json",
+      "sha1": "757320931c822e7a1e38edb991436e7f96d9123a"
+    },
+    {
+      "path": "overrides/config/BBEConfig.json",
+      "sha1": "5616ee676e3b0169d60fd9f122cdf7d4d51569d5"
+    },
+    {
+      "path": "overrides/config/DistantHorizons.toml",
+      "sha1": "c499e358cc01b9b81adf2fee7dec9583620a6512"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/black_eye.json",
+      "sha1": "7df87023157037b709762a5f0f97b2a83b76e009"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/cold_eye.json",
+      "sha1": "77a46599c73548bcb8b02824bfc0f45cb74a5e0e"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/corrupted_eye.json",
+      "sha1": "fbbc8f1711da74d9405c91cc4666afdb8f71590e"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/cryptic_eye.json",
+      "sha1": "fbf5f468a15ab320c68ccb00cc415b4e9313e5a6"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/cursed_eye.json",
+      "sha1": "ddd2d91eec0b673e982523755600305fd4edcd27"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/evil_eye.json",
+      "sha1": "b548a95960d6b75d125d9aea18bbcfe60083968f"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/exotic_eye.json",
+      "sha1": "2ac41101c1fed934223a5fdf9cc6619b6141147d"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/guardian_eye.json",
+      "sha1": "2c5367fa774d0148c9cf43f53074656cef94c9ec"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/lost_eye.json",
+      "sha1": "c5c0f90e4b6e656a7624ac3318604a77404f7ddf"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/magical_eye.json",
+      "sha1": "31ff98048ae957401f232ca12b58a175dd499ace"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/nether_eye.json",
+      "sha1": "e038db5aefd0a2f345e84aca11cb8d15bb79056f"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/old_eye.json",
+      "sha1": "3da00e31df3cc89f2f1a6ab2261563906018f908"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/rogue_eye.json",
+      "sha1": "6db3cf41f2e5177d4409accb89b16aa370ce3cb9"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/undead_eye.json",
+      "sha1": "6bcc7f16a14150576a80a60913aeb2e85fe26ec5"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/witch_eye.json",
+      "sha1": "a973c8561999440ee716e977aa4292c15b5fdf7e"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/Eyes/wither_eye.json",
+      "sha1": "33fdcefa6bb066ed86de4ffcf907bb4779020b5d"
+    },
+    {
+      "path": "overrides/config/EndRemastered-NeoForge/endrem.json",
+      "sha1": "f61ce7faee2942c48cec45a8493ad43ad381fc48"
+    },
+    {
+      "path": "overrides/config/aero_cam_sync-client.toml",
+      "sha1": "347463c9de0e20742ecb9935ea2cf36b7d0ede51"
+    },
+    {
+      "path": "overrides/config/aero_player_tilt-client.toml",
+      "sha1": "9e1b852ba9075a42c35783070d85f33e9e845f29"
+    },
+    {
+      "path": "overrides/config/aero_player_tilt-server.toml",
+      "sha1": "932fe3f07326ce1fa25993b472df82bdca0e7b3d"
+    },
+    {
+      "path": "overrides/config/aeronautics-client.toml",
+      "sha1": "bfeef9cdbcd934c4bbce58f3e25dd303845de5ee"
+    },
+    {
+      "path": "overrides/config/aeronautics-server.toml",
+      "sha1": "427bd55fa8cea09a79f6d00947cbca9944a36dd5"
+    },
+    {
+      "path": "overrides/config/aeronautics_utility_objects-server.toml",
+      "sha1": "6059bb6d16a89078f3d3a88ee04825c4c7721bab"
+    },
+    {
+      "path": "overrides/config/aeroworks-client.toml",
+      "sha1": "75a0e65c73f4ee26a82aa1ae6aa606009db5e419"
+    },
+    {
+      "path": "overrides/config/aeroworks-common.toml",
+      "sha1": "4c5cae33aa3dc393302de80bd3cd34af120fe57a"
+    },
+    {
+      "path": "overrides/config/aiimprovements-common.toml",
+      "sha1": "35614842fd83876730c7b0aa100d4cc29e08ac77"
+    },
+    {
+      "path": "overrides/config/amendments-client.toml",
+      "sha1": "7f765bfb75ed7f632f398f9443bb75c1cf5aa53f"
+    },
+    {
+      "path": "overrides/config/amendments-common.toml",
+      "sha1": "11109aa995dff5be136ae02a10bf485a1e39ba10"
+    },
+    {
+      "path": "overrides/config/appleskin-client.toml",
+      "sha1": "e3b64be4e4d635eaef5430a06d90a77600647477"
+    },
+    {
+      "path": "overrides/config/bettercaves/README.txt",
+      "sha1": "3c98cdf993a30712d4a0c6a008845a61ca8915b9"
+    },
+    {
+      "path": "overrides/config/bettercaves/neoforge-1_21_1/README.txt",
+      "sha1": "f0f0630195b032113e179b47e27803fc2174ef1e"
+    },
+    {
+      "path": "overrides/config/bettercaves/neoforge-1_21_1/liquidregions.json",
+      "sha1": "12fa57a7462fec82c64dc30c0a40a9747f995671"
+    },
+    {
+      "path": "overrides/config/betterdeserttemples-neoforge-1_21.toml",
+      "sha1": "6ebf8ef02eb69875cd753aeb945951aeb4dd6c3a"
+    },
+    {
+      "path": "overrides/config/betterdeserttemples/README.txt",
+      "sha1": "7d685fa191148b59f2d9dd19f06ce0f4d6dee2f3"
+    },
+    {
+      "path": "overrides/config/betterdeserttemples/neoforge-1_21/README.txt",
+      "sha1": "80a9d927f4978590ec21d5ae2e2a8e68b16f3277"
+    },
+    {
+      "path": "overrides/config/betterdeserttemples/neoforge-1_21/armorstands.json",
+      "sha1": "a2904273d073ad662ccadde3f624c7bb8c736b1f"
+    },
+    {
+      "path": "overrides/config/betterdeserttemples/neoforge-1_21/itemframes.json",
+      "sha1": "503db22a86e52e1259765641719c35bb21b09029"
+    },
+    {
+      "path": "overrides/config/betterdungeons-neoforge-1_21.toml",
+      "sha1": "def824d803ac6e4bf71c5e1ee37d88e9dd389bf5"
+    },
+    {
+      "path": "overrides/config/betterendisland-neoforge-1_21.toml",
+      "sha1": "c1bad3b6be78c46e937cac995708ebad3c4487b4"
+    },
+    {
+      "path": "overrides/config/betterfortresses-neoforge-1_21.toml",
+      "sha1": "56fa556f917e638d508d1f0ee4dae90fdf2c60ae"
+    },
+    {
+      "path": "overrides/config/betterfortresses/README.txt",
+      "sha1": "898e0d430a5395007d520caa4dd1d47c611de703"
+    },
+    {
+      "path": "overrides/config/betterfortresses/neoforge-1_21/README.txt",
+      "sha1": "abaeda3856b09c5dd80e1b5ada9aaf171d038995"
+    },
+    {
+      "path": "overrides/config/betterfortresses/neoforge-1_21/itemframes.json",
+      "sha1": "4a406edd3db6709043a628f47baa9a26f9e3dbd0"
+    },
+    {
+      "path": "overrides/config/betterjungletemples-neoforge-1_21.toml",
+      "sha1": "01fcf1837158eec0e2b83420df2dc55c74a32f9f"
+    },
+    {
+      "path": "overrides/config/bettermineshafts-neoforge-1_21.toml",
+      "sha1": "1c62044c3b707a9b38805418ad253d276a4ccf15"
+    },
+    {
+      "path": "overrides/config/betteroceanmonuments-neoforge-1_21.toml",
+      "sha1": "aa322c686ab2eaaebb97a2aa86e38b1e309cd72b"
+    },
+    {
+      "path": "overrides/config/betterstrongholds-neoforge-1_21.toml",
+      "sha1": "961f5166556ed2b2459e261f92daab38b7685945"
+    },
+    {
+      "path": "overrides/config/betterstrongholds/README.txt",
+      "sha1": "00ed29b440752cac0617bd7d2c44c971097e2c8c"
+    },
+    {
+      "path": "overrides/config/betterstrongholds/neoforge-1_21/README.txt",
+      "sha1": "ee9c20aeefab7187288a4289d129a3155efa5823"
+    },
+    {
+      "path": "overrides/config/betterstrongholds/neoforge-1_21/armorstands.json",
+      "sha1": "a865f2b516be5c32ca9ba8d24757ce529de6bf53"
+    },
+    {
+      "path": "overrides/config/betterstrongholds/neoforge-1_21/itemframes.json",
+      "sha1": "d9392c98ecd17c029568201ab15f9ef4c6d60d45"
+    },
+    {
+      "path": "overrides/config/betterstrongholds/neoforge-1_21/ores.json",
+      "sha1": "277ada4fb634ed10b6db02738c4f31d9a14f722c"
+    },
+    {
+      "path": "overrides/config/betterstrongholds/neoforge-1_21/rareblocks.json",
+      "sha1": "4ff32e2d16dcfd03c2010c7a9a7473d53a69ea1e"
+    },
+    {
+      "path": "overrides/config/betterwitchhuts-neoforge-1_21.toml",
+      "sha1": "ea23b6d2ef7087a8b2d58e7b224cadee36063df5"
+    },
+    {
+      "path": "overrides/config/brewinandchewin-client.toml",
+      "sha1": "62b2b3a8bf25d7996d7086617260d64ad6e4023e"
+    },
+    {
+      "path": "overrides/config/brewinandchewin-common.toml",
+      "sha1": "d3cdcff5e5ffa9e385c0fc735b6c298c4386c400"
+    },
+    {
+      "path": "overrides/config/c2me.toml",
+      "sha1": "e505e2794566df3f0b5c5b5ec3aad5885b089187"
+    },
+    {
+      "path": "overrides/config/chefsdelight-common.toml",
+      "sha1": "f5726339819a3d7a268a5f402f3e622421dff9fd"
+    },
+    {
+      "path": "overrides/config/climbable_ropes-client.toml",
+      "sha1": "17965630a86e1b2222f7c7d1435f9591aa4bedcc"
+    },
+    {
+      "path": "overrides/config/climbable_ropes-server.toml",
+      "sha1": "0adfdb54f604924b407b01ee0f6789c4bb713b52"
+    },
+    {
+      "path": "overrides/config/copycats-client.toml",
+      "sha1": "ee4a884faae0308a657a13d740f1d765e30c642e"
+    },
+    {
+      "path": "overrides/config/copycats-common.toml",
+      "sha1": "41c5b32a1d8b9b7cc2ae72f130e5c8199c46b488"
+    },
+    {
+      "path": "overrides/config/copycats-server.toml",
+      "sha1": "b07c36170b190726601f453ca534f6eee45aded9"
+    },
+    {
+      "path": "overrides/config/cosmeticarmorreworked-client.json",
+      "sha1": "be92b2679e7364ffc0efb215228a5a27d5a354a9"
+    },
+    {
+      "path": "overrides/config/cosmeticarmorreworked-common.json",
+      "sha1": "fdc5161da913741f26194e11f60b6df375889554"
+    },
+    {
+      "path": "overrides/config/create-client.toml",
+      "sha1": "498fc51a3ee2b9b97479c5da3761eac070e5be69"
+    },
+    {
+      "path": "overrides/config/create-common.toml",
+      "sha1": "62ed6cc65a2043b7ddc4cb4f7c4f1d42855293de"
+    },
+    {
+      "path": "overrides/config/create-server.toml",
+      "sha1": "d9102f8ecffddf71ae7bde3d85454712973a52ff"
+    },
+    {
+      "path": "overrides/config/create_dragons_plus-client.toml",
+      "sha1": "fd12d12912472511b5f117d0c96cd9f7999f7084"
+    },
+    {
+      "path": "overrides/config/create_dragons_plus-common.toml",
+      "sha1": "c25806d759072a5f2fa2d64e48fef7fc13f22617"
+    },
+    {
+      "path": "overrides/config/create_dragons_plus-server.toml",
+      "sha1": "b586ba29380c4ff331d266c60315bf16f271c102"
+    },
+    {
+      "path": "overrides/config/create_dragons_plus-simulated-extension-server.toml",
+      "sha1": "826cbf510b974d9f40e2c699dc14c6e5520995e2"
+    },
+    {
+      "path": "overrides/config/create_enchantment_industry-client.toml",
+      "sha1": "8e85d31752eaa9e931fcab5427a7c1a3f86f6c30"
+    },
+    {
+      "path": "overrides/config/create_enchantment_industry-common.toml",
+      "sha1": "812383ac9d6c3d7d3b6828596f9bfe32b96dcd27"
+    },
+    {
+      "path": "overrides/config/create_enchantment_industry-server.toml",
+      "sha1": "d1d67e80c1c8494caf312d0ddd87082d66381035"
+    },
+    {
+      "path": "overrides/config/create_power_loader-server.toml",
+      "sha1": "6ed208b0645d2ee1ea2818060bdd6ace8ebb9c44"
+    },
+    {
+      "path": "overrides/config/create_radar-client.toml",
+      "sha1": "0c62cba62d20cef1925bbe901e67d685482d649b"
+    },
+    {
+      "path": "overrides/config/create_radar-server.toml",
+      "sha1": "502ddbd50ada3fccf11327d685196e2cccb20913"
+    },
+    {
+      "path": "overrides/config/createadditionallogistics-common.toml",
+      "sha1": "c268a6d1486ac23830fb6f53b72139b60ba70f2d"
+    },
+    {
+      "path": "overrides/config/createadditionallogistics-server.toml",
+      "sha1": "76f5eaa7b57b4392930b479a526a8485bef9d22d"
+    },
+    {
+      "path": "overrides/config/createbigcannons-client.toml",
+      "sha1": "d850d2a039420a06416eeb19713b33a4c907b9ab"
+    },
+    {
+      "path": "overrides/config/createbigcannons-server.toml",
+      "sha1": "4bf6eb6d04a58a4d82c6b74897e14fbcb9416e99"
+    },
+    {
+      "path": "overrides/config/createdieselgenerators-client.toml",
+      "sha1": "b0ac64ceeff221915b476c232f4715dd1072232f"
+    },
+    {
+      "path": "overrides/config/createdieselgenerators-common.toml",
+      "sha1": "254f5d4a342e70247ed62a7d980963d07dbe99e4"
+    },
+    {
+      "path": "overrides/config/createdieselgenerators-server.toml",
+      "sha1": "9979496aa067286316405024067a4ff124bf0415"
+    },
+    {
+      "path": "overrides/config/createnuclear-client.toml",
+      "sha1": "a0dfd5c5783f97b3e236096d681c149496ab842d"
+    },
+    {
+      "path": "overrides/config/createnuclear-common.toml",
+      "sha1": "cbadb6d2cabe5d1665ff777b7bb0ef445e33be25"
+    },
+    {
+      "path": "overrides/config/createnuclear-server.toml",
+      "sha1": "b39bfd1f6342244cc547153b8785c7ba0ea7d9c5"
+    },
+    {
+      "path": "overrides/config/createnuclear-telemetry-environment.toml",
+      "sha1": "c7099cb22379ec4f41c06e29658c1a7a50204d7f"
+    },
+    {
+      "path": "overrides/config/createnuclear-telemetry-reactor.toml",
+      "sha1": "6717c10a8819ed369cf5a9ae9fb30030cb98963e"
+    },
+    {
+      "path": "overrides/config/createnuclear-telemetry.toml",
+      "sha1": "b1f5b12b155b9c4255d298deb45774ae0cb16a3e"
+    },
+    {
+      "path": "overrides/config/createpropulsion-client.toml",
+      "sha1": "44cea5e74b4d56f551e14aa544e1cfed8391d920"
+    },
+    {
+      "path": "overrides/config/createpropulsion-common.toml",
+      "sha1": "d7309c8ed77c1c5d89d13a263ea973e0c03294f8"
+    },
+    {
+      "path": "overrides/config/createrailwaysnavigator-client.toml",
+      "sha1": "c1725f965e8d3e6424376badc7d2dea5cdffd18e"
+    },
+    {
+      "path": "overrides/config/createrailwaysnavigator-common.toml",
+      "sha1": "cdf304b0898fb3fbbc107060c8f0db8c602b84e7"
+    },
+    {
+      "path": "overrides/config/createrailwaysnavigator-server.toml",
+      "sha1": "2cea8b11a1ce8d3eaa16887dce167bc272d4f198"
+    },
+    {
+      "path": "overrides/config/curios-client.toml",
+      "sha1": "369717e89c75b58c3064fc0d1a408c60e9f17070"
+    },
+    {
+      "path": "overrides/config/curios-common.toml",
+      "sha1": "315972fac2e0ad7fb6bbc9f945b05eef57e92cd7"
+    },
+    {
+      "path": "overrides/config/curios-server.toml",
+      "sha1": "81d93eedbe298af8dbc0f41ddf930563de3ed98d"
+    },
+    {
+      "path": "overrides/config/dndecor-server.toml",
+      "sha1": "b3f504a9f9810fea1fa4e6837cbb9e922137b537"
+    },
+    {
+      "path": "overrides/config/dragonlib-client.toml",
+      "sha1": "2503bfcc27d26ee711cc0c1783369238f8e23af9"
+    },
+    {
+      "path": "overrides/config/dragonlib-common.toml",
+      "sha1": "d84475ee65622c4c07908bd9e16f19da736c035b"
+    },
+    {
+      "path": "overrides/config/dragonlib-server.toml",
+      "sha1": "3f6165e771731c29a8489a40417d822df93ef73c"
+    },
+    {
+      "path": "overrides/config/drivebywire-common.toml",
+      "sha1": "c0d51c3bcdf93495ec2055743d44c8f5368bec0c"
+    },
+    {
+      "path": "overrides/config/drivebywiretypewriter-client.toml",
+      "sha1": "6a81fc6c9593d4a62dd09aa0e829d016d541b206"
+    },
+    {
+      "path": "overrides/config/dungeonsdelight-client-config.toml",
+      "sha1": "af12324a8e0a8ccc1dde2f6755d416f2f08ce608"
+    },
+    {
+      "path": "overrides/config/dungeonsdelight-config.toml",
+      "sha1": "51b280b7e32981a50e476d8c0f569680d927988e"
+    },
+    {
+      "path": "overrides/config/emi.css",
+      "sha1": "ce0fedbfa2556c8c1f1e320eb82af032ba81e8c3"
+    },
+    {
+      "path": "overrides/config/emi_loot_config.toml",
+      "sha1": "e712dfbe33f0780b4de581a500590853f083196a"
+    },
+    {
+      "path": "overrides/config/entityculling.json",
+      "sha1": "71d872172923ba0b593d8654bfd596f9520ddc8b"
+    },
+    {
+      "path": "overrides/config/farmersdelight-client.toml",
+      "sha1": "376d9f84ec76953b4cd907387f4fc55069350250"
+    },
+    {
+      "path": "overrides/config/farmersdelight-common.toml",
+      "sha1": "7600f1899a7704d0cc4f0a81f4694b8c47026bcf"
+    },
+    {
+      "path": "overrides/config/ferritecore-mixin.toml",
+      "sha1": "a8af962ea8f0698377dba96a722ce21dedcde8cc"
+    },
+    {
+      "path": "overrides/config/flywheel-client.toml",
+      "sha1": "a6b8e074fa713616371da744b1c4d2ad19024ffc"
+    },
+    {
+      "path": "overrides/config/fml.toml",
+      "sha1": "5448b202d300702f6b654b522bbd2c39743702c0"
+    },
+    {
+      "path": "overrides/config/fzzy_config/keybinds.toml",
+      "sha1": "f808afa706d9a4934612b20e1efd513416a0e8f1"
+    },
+    {
+      "path": "overrides/config/immediatelyfast.json",
+      "sha1": "9005fdfb4eeaa64cf158b244b263aa5347d03db0"
+    },
+    {
+      "path": "overrides/config/immersive_melodies.json",
+      "sha1": "73f693e33a4481104a78c0df34b029ad7fb8a25a"
+    },
+    {
+      "path": "overrides/config/immersive_paintings/client_config.toml",
+      "sha1": "5f78fee54be5e26fcee3c5c1e41654e6b3d1897e"
+    },
+    {
+      "path": "overrides/config/immersive_paintings/common_config.toml",
+      "sha1": "ff65741ce848d8734037412017bf643efc003469"
+    },
+    {
+      "path": "overrides/config/jei/blacklist.json",
+      "sha1": "a8a4458dce77bc89e82e71719ad2cc14b2739d39"
+    },
+    {
+      "path": "overrides/config/jei/client/default/jei-client.ini",
+      "sha1": "1cf86d58fe30df29245c6bdeaea7deb3c34869ce"
+    },
+    {
+      "path": "overrides/config/jei/client/default/jei-colors.ini",
+      "sha1": "a0b5388f559355560719adc93408da864a72d3e8"
+    },
+    {
+      "path": "overrides/config/jei/client/default/jei-debug.ini",
+      "sha1": "21114b8d222eb2a62d43404e1496664037119b8d"
+    },
+    {
+      "path": "overrides/config/jei/client/default/jei-mod-id-format.ini",
+      "sha1": "a78ca513a5da04416aff948ed306253b15a2710a"
+    },
+    {
+      "path": "overrides/config/jei/client/recipe-category-sort-order.ini",
+      "sha1": "51379c12996895cf11251d082ed50f28fd5f0fa3"
+    },
+    {
+      "path": "overrides/config/jei/server/world/default/jei-server.ini",
+      "sha1": "e8b195526ded143c1666adfab8f11f4015c5c911"
+    },
+    {
+      "path": "overrides/config/lambdynlights.toml",
+      "sha1": "f1802304ca2baab1cf4018c25267c203846fe7c2"
+    },
+    {
+      "path": "overrides/config/ldfix-common.toml",
+      "sha1": "b3bae70e60e79d9a41a387352ca3289006491e6c"
+    },
+    {
+      "path": "overrides/config/lithium.properties",
+      "sha1": "38f2993a7d80d0a6a25eb6182bd6898af24a16eb"
+    },
+    {
+      "path": "overrides/config/lithostitched.json",
+      "sha1": "9ae03c2dafdba47d9518aae1865d20e5abadbe03"
+    },
+    {
+      "path": "overrides/config/loconautics-client.toml",
+      "sha1": "e46d74a48bbd1730c2d1b34bda1ab5b2584fe244"
+    },
+    {
+      "path": "overrides/config/loconautics-experimental.toml",
+      "sha1": "5580cb5b42410fbf9a1155ecf0535dd093330682"
+    },
+    {
+      "path": "overrides/config/loconautics-server.toml",
+      "sha1": "82dfe093506ed3c7a58fa370d1e5d10b8b2694f3"
+    },
+    {
+      "path": "overrides/config/lodestone-client.toml",
+      "sha1": "db4dbb662f729686830fb0d461313184d1fc2f2f"
+    },
+    {
+      "path": "overrides/config/mapsyncer-client.toml",
+      "sha1": "b8864b650d997b8e0116ae3fced3cd62cb462043"
+    },
+    {
+      "path": "overrides/config/mapsyncer-server.toml",
+      "sha1": "878e235bf7695dc9ec18f18eff16c41509f5ff6d"
+    },
+    {
+      "path": "overrides/config/mezz_config/client/default/settings.ini",
+      "sha1": "1f22cd48de02f98b8deda413d9f51a9b520e787c"
+    },
+    {
+      "path": "overrides/config/modernfix-common.toml",
+      "sha1": "67d29a1db4c6d7d97b4912e5ef3aae34347d3e38"
+    },
+    {
+      "path": "overrides/config/modernfix-mixins.properties",
+      "sha1": "de9a401766aed247a6e75ac9a675b8dceec9c923"
+    },
+    {
+      "path": "overrides/config/moonlight-client.toml",
+      "sha1": "73cddbb3485da9419e3350511884b5c97865afd0"
+    },
+    {
+      "path": "overrides/config/moonlight-common.toml",
+      "sha1": "4d66f0f9b463792e9ed36780928d349421ff9ab2"
+    },
+    {
+      "path": "overrides/config/moreculling.toml",
+      "sha1": "0700962f9731f2c9689263e6c25db710668c6df4"
+    },
+    {
+      "path": "overrides/config/neoforge-client.toml",
+      "sha1": "90754349a7bc416f9242df9a24b821d8beccc15d"
+    },
+    {
+      "path": "overrides/config/neoforge-common.toml",
+      "sha1": "5a9caac83eb118eaf22abc37389f7b743e475fe1"
+    },
+    {
+      "path": "overrides/config/neoforge-server.toml",
+      "sha1": "6e589499975366719134967e8ad049ee10d8caac"
+    },
+    {
+      "path": "overrides/config/notenoughanimations.json",
+      "sha1": "f102807aca4ae0902c349cc3c68ad7561b373ceb"
+    },
+    {
+      "path": "overrides/config/numismatics-client.toml",
+      "sha1": "d4310c081cbe4dd7b518d0a7be23bee369c0445f"
+    },
+    {
+      "path": "overrides/config/numismatics-common.toml",
+      "sha1": "0efaab2dfe35240dec331bfbacafe317675a3b67"
+    },
+    {
+      "path": "overrides/config/numismatics-server.toml",
+      "sha1": "f9d6210b99ec523d413c123781d189e4c0410425"
+    },
+    {
+      "path": "overrides/config/offroad-server.toml",
+      "sha1": "1dc8951f873e490ae81989d878cb8b5101455d49"
+    },
+    {
+      "path": "overrides/config/offroadstepup-common.toml",
+      "sha1": "17e890fc88d69a0572342bb9d13292f24e2629ce"
+    },
+    {
+      "path": "overrides/config/packetfixer.properties",
+      "sha1": "a4152e517de3b75020f8ef6f0fcfb768c0368b1b"
+    },
+    {
+      "path": "overrides/config/paddlewheels-server.toml",
+      "sha1": "3b079dd6fcf949d07092e909c695aaa12d9a9e0c"
+    },
+    {
+      "path": "overrides/config/particle_core_config.toml",
+      "sha1": "43e6c438d51b00a097df56f6625d62bd3ce8029a"
+    },
+    {
+      "path": "overrides/config/particle_core_disabled_optimizations_v2.json",
+      "sha1": "b4bf74388de7da02460fe124655439bfbcf2c29a"
+    },
+    {
+      "path": "overrides/config/ponder-client.toml",
+      "sha1": "deddc6f67e212577af0151dd6e0ddf7830a65d3e"
+    },
+    {
+      "path": "overrides/config/powergrid-client.toml",
+      "sha1": "49de848b853ce11604b2a9e12481325e10e90bc8"
+    },
+    {
+      "path": "overrides/config/powergrid-common.toml",
+      "sha1": "f8f7260f3ccf0fd31dd1a4a51e02a2dbbbdace82"
+    },
+    {
+      "path": "overrides/config/powergrid-server.toml",
+      "sha1": "0a5dab8f316a760c28b7c3834656b43918ef935a"
+    },
+    {
+      "path": "overrides/config/railways-client.toml",
+      "sha1": "145e6cc32593924b41779cf9f39588d9a747b451"
+    },
+    {
+      "path": "overrides/config/railways-common.toml",
+      "sha1": "d53ad6bb85d5293ab80ee8c3983672f359084cd9"
+    },
+    {
+      "path": "overrides/config/railways-server.toml",
+      "sha1": "cdbf3bcff78325c86a969d4030471108746403a8"
+    },
+    {
+      "path": "overrides/config/ritchiesprojectilelib-server.toml",
+      "sha1": "0ae8dc559b5cbec7cfa6a6a37359c4ced780cc26"
+    },
+    {
+      "path": "overrides/config/runiclib.json",
+      "sha1": "364b8171be44e793bcdb2591f0f76d3ae1e6c554"
+    },
+    {
+      "path": "overrides/config/rusticdelight-common.toml",
+      "sha1": "84aa45c699571e2f9bfbe5bd835066e453af684a"
+    },
+    {
+      "path": "overrides/config/sable-client.toml",
+      "sha1": "e8f806b583ccda048e84a0bb6294e01968beea9e"
+    },
+    {
+      "path": "overrides/config/sable-common.toml",
+      "sha1": "00dc7fcbb01ea87c7020307e5481e174977f4d79"
+    },
+    {
+      "path": "overrides/config/sable-server.toml",
+      "sha1": "2ae72c8b6392b27c338bb2392ecf00733f032fe1"
+    },
+    {
+      "path": "overrides/config/servercore/config.yml",
+      "sha1": "abb7dfb7cce81a60097b56fa875b508e3589d365"
+    },
+    {
+      "path": "overrides/config/servercore/optimizations.yml",
+      "sha1": "a906c6930e2224ea376c59d91739a6128dab42e6"
+    },
+    {
+      "path": "overrides/config/simulated-client.toml",
+      "sha1": "5ecd38c0dc2dc7245bbbb7ad0187a1196f816d2f"
+    },
+    {
+      "path": "overrides/config/simulated-server.toml",
+      "sha1": "1ab3343ed4a74008ad939c208a2536d7b3e79fe0"
+    },
+    {
+      "path": "overrides/config/simulatedcoasters-common.toml",
+      "sha1": "951bfbf6e95fdaabd6b70d59b7fe218a55c807b1"
+    },
+    {
+      "path": "overrides/config/skinlayers.json",
+      "sha1": "9552e0366319f47881639dbcb36713bbfad98a58"
+    },
+    {
+      "path": "overrides/config/skullgraves-client.toml",
+      "sha1": "2fa31f4de39d2c649f776ce3f4fd2f5c2c64d571"
+    },
+    {
+      "path": "overrides/config/skullgraves-server.toml",
+      "sha1": "f71c1b2d5252562eb55f049ed6f80d081c1a6f85"
+    },
+    {
+      "path": "overrides/config/sliceanddice-client.toml",
+      "sha1": "f77b038e492020549823f5ab5978858ff88a61a5"
+    },
+    {
+      "path": "overrides/config/sliceanddice-common.toml",
+      "sha1": "a511f7e2fff2da3bf7263b288fb00725e3ad9697"
+    },
+    {
+      "path": "overrides/config/sodium-fingerprint.json",
+      "sha1": "c238adb97fe3e31e558cf5cac3951d577da1549d"
+    },
+    {
+      "path": "overrides/config/sodium-mixins.properties",
+      "sha1": "5455463ee999b945c1cff8ae90f2b705e19fb86c"
+    },
+    {
+      "path": "overrides/config/sodium-options.json",
+      "sha1": "f94c57d0a992e4201e71401c82e2de166bb9bd48"
+    },
+    {
+      "path": "overrides/config/supplementaries-client.toml",
+      "sha1": "d9474d389eae15ebbd942a9cd95bc49f2206b7c7"
+    },
+    {
+      "path": "overrides/config/supplementaries-common.toml",
+      "sha1": "d87340a3f540bfc12e9c1d88f96c98cd06fc5f7d"
+    },
+    {
+      "path": "overrides/config/suppsquared-common.toml",
+      "sha1": "88e449325509c8d2c8b79e869a03ef72634b5b59"
+    },
+    {
+      "path": "overrides/config/tectonic.json",
+      "sha1": "a49cbe958d4c45c59783b426a5079ad83ed2a206"
+    },
+    {
+      "path": "overrides/config/terrablender.toml",
+      "sha1": "784d8916886126533140aacc68efd71d01923cb1"
+    },
+    {
+      "path": "overrides/config/tracks-server.toml",
+      "sha1": "17f945c24c41206eb52b12cb0b3ebce4f5016b31"
+    },
+    {
+      "path": "overrides/config/transition.json",
+      "sha1": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5"
+    },
+    {
+      "path": "overrides/config/trender.json",
+      "sha1": "1ecd2edb27bfbc69f24e0cd52d3a22f98bdce8f0"
+    },
+    {
+      "path": "overrides/config/voicechat/category-volumes.properties",
+      "sha1": "8416bbe0743249676e7ebadf8905f06bc3f7d6ac"
+    },
+    {
+      "path": "overrides/config/voicechat/player-volumes.properties",
+      "sha1": "7dfbbc24e0f07706c5f2f837c6acb2510e5140ae"
+    },
+    {
+      "path": "overrides/config/voicechat/translations.properties",
+      "sha1": "51ed6d74ce390b2219a85fb3cfdad19c85039d79"
+    },
+    {
+      "path": "overrides/config/voicechat/username-cache.json",
+      "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f"
+    },
+    {
+      "path": "overrides/config/voicechat/voicechat-client.properties",
+      "sha1": "6d64fb5eba8146b11587df9fecc1e947ea3108d2"
+    },
+    {
+      "path": "overrides/config/voicechat/voicechat-server.properties",
+      "sha1": "0689d8d2187792962915e791de257327c640da36"
+    },
+    {
+      "path": "overrides/config/weight-server.toml",
+      "sha1": "aeb019c37dc130f3f576dab5a245c67688a43cb4"
+    },
+    {
+      "path": "overrides/config/weight/entity_weights.json",
+      "sha1": "be9015016e16931eb4723ed48674f9760e797e6b"
+    },
+    {
+      "path": "overrides/config/weight/item_weights.json",
+      "sha1": "f73f35b1628280fd829b376012f2225e479d2279"
+    },
+    {
+      "path": "overrides/config/xaero/lib/client.cfg",
+      "sha1": "45cccfb3eb8a7a784bd4c29539e5558445f90bcf"
+    },
+    {
+      "path": "overrides/config/xaero/lib/common.cfg",
+      "sha1": "8ae8d6ea0330bec2c0db28b109a12443708f1e7b"
+    },
+    {
+      "path": "overrides/config/xaero/lib/profiles/default.cfg",
+      "sha1": "253bac0f5181c8db8e488832c46a8d40018650cf"
+    },
+    {
+      "path": "overrides/config/xaero/lib/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/client.cfg",
+      "sha1": "a18a4a75d6f033c35ecde56c14306760715a3a19"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/common.cfg",
+      "sha1": "de09f45b29b264432b80d34bb0c336bd552fb9ee"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/default_radar_categories_client.json",
+      "sha1": "21fd62895118ce2198968bc8feb3ba9e2031f206"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/default_radar_categories_server.json",
+      "sha1": "c247867b018103357eb4015059fe209cc562de51"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/profiles/default.cfg",
+      "sha1": "f2f6ac1fbc53ce3a08e002735fefd93bed2db8ab"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+      "sha1": "2b8d12369471b57bfa6426254b2170bc8e6b3b88"
+    },
+    {
+      "path": "overrides/config/xaero/minimap/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    },
+    {
+      "path": "overrides/config/xaero/world-map/client.cfg",
+      "sha1": "27b70648a1bccd0561ae94c0a1a978f283893dea"
+    },
+    {
+      "path": "overrides/config/xaero/world-map/common.cfg",
+      "sha1": "c3c64f24c8d33940264147473e4a1c8ba5c219ff"
+    },
+    {
+      "path": "overrides/config/xaero/world-map/profiles/default.cfg",
+      "sha1": "2f1680b1a14bf8cc756c5911c9b9f90e119a365e"
+    },
+    {
+      "path": "overrides/config/xaero/world-map/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    },
+    {
+      "path": "overrides/config/xaerohud.txt",
+      "sha1": "7235e01cb97f766d1411ce97cdf65329297093c2"
+    },
+    {
+      "path": "overrides/config/xaeropatreon.txt",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+      "path": "overrides/config/yungscavebiomes-neoforge-1_21_1.toml",
+      "sha1": "cbbffac77c536cbf057554623119d09f44aa7fbf"
+    },
+    {
+      "path": "overrides/config/zfastnoise.mixin.properties",
+      "sha1": "d70330b05da1bd5fc0594e93eddd52d02885ba54"
+    },
+    {
+      "path": "overrides/icon.png",
+      "sha1": "4b3e0a6318cc7e197e49acbe3b4d346a7b84a4dd"
+    },
+    {
+      "path": "overrides/options.txt",
+      "sha1": "7fe6ac9d6b6dddc4fb26a7d7c8751c9fa926a89c"
+    },
+    {
+      "path": "overrides/servers.dat",
+      "sha1": "f27d72f4fcbf513004545a9df1a42e46c0de7f9f"
+    }
+  ]
+}

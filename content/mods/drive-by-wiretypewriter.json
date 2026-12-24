@@ -1,0 +1,23 @@
+{
+  "name": "Drive-By-Wire:Typewriter",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "lDYpnxit",
+      "slug": "drive-by-wiretypewriter",
+      "versionId": "Zu7emlh1",
+      "versionNumber": "1.2.0",
+      "filename": "drivebywire-typewriter-1.2.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/lDYpnxit/versions/Zu7emlh1/drivebywire-typewriter-1.2.0.jar",
+      "sha1": "ec9eff217478db0250560cb40294f64966ea0ffe",
+      "sha512": "663ec8dc5db7a18033592d6479ccb0d5df44ac1439d5be07c87da6ecf2c350b7b616dbf8e63a4589ad59eeefad8c916db5546fa6d1604bf3e5ee53ca5b6368bc",
+      "fileSize": 176414
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

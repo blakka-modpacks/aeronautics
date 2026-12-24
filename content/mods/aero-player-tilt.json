@@ -1,0 +1,23 @@
+{
+  "name": "Aeronautics Player Tilt",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "R8r1wiW4",
+      "slug": "aero-player-tilt",
+      "versionId": "Uo614S90",
+      "versionNumber": "0.3.3",
+      "filename": "aero_player_tilt-0.3.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/R8r1wiW4/versions/Uo614S90/aero_player_tilt-0.3.3.jar",
+      "sha1": "5206bb465108fbfce42b6931f6e3c0d3284acc86",
+      "sha512": "c13c708f768863c7ed31113dcd6014a5b98bf0f3fa06a091d02854092b26cda235ac4fbdca5c5169823aa8ca122d6369684032a155d95cb140f40c9c97a46c33",
+      "fileSize": 941015
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

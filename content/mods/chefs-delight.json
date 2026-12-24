@@ -1,0 +1,23 @@
+{
+  "name": "Chef's Delight - Farmer's Delight Villagers",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "pvcsfne4",
+      "slug": "chefs-delight",
+      "versionId": "N8hZwT7r",
+      "versionNumber": "1.0.6-neoforge-1.21.1",
+      "filename": "chefsdelight-1.0.6.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pvcsfne4/versions/N8hZwT7r/chefsdelight-1.0.6.jar",
+      "sha1": "9e5992b895dbde9f31fd2f0590dcac925adfcc55",
+      "sha512": "a9052c7343ead876fd3c772e2c6bd274e4401bdad66458667f9a9cf5ea52c2778ecbb4051a9238ab9f6430a0d83be0619240a9c6ff32732a1916bc96d82148f6",
+      "fileSize": 98747
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

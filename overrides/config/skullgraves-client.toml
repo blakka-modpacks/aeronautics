@@ -1,0 +1,28 @@
+[render]
+	#Rotation speed of the skull, in degrees per tick.
+	# Default: 3.0
+	# Range: -30.0 ~ 30.0
+	spinDegreesPerTick = 3.0
+	#Render the dead player's name above the skull.
+	showNameTag = true
+	#Make the name's letters ripple in time with the skull's bob.
+	#The wavy nameplate drops vanilla's translucent backing plate (per-letter plates
+	#would seam and stair-step) and uses a drop shadow for contrast instead.
+	#Turn this off for a plain vanilla nameplate.
+	wavyNameTag = true
+
+[fx]
+	#Multiplier on soul particle output. 0 disables particles.
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	particleDensity = 1.0
+	#Play the looping soul sound while a grave is being collected.
+	playSounds = true
+	#Draw a thread of soul motes drifting from you into a nearby grave.
+	#It stops as soon as a collection starts, so it never competes with the
+	#much denser item-flight particles.
+	showProximityTrail = true
+	#How close you must be, in blocks, for the soul thread to appear.
+	# Default: 7.0
+	# Range: 0.0 ~ 32.0
+	proximityTrailRange = 7.0

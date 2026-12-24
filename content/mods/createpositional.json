@@ -1,0 +1,23 @@
+{
+  "name": "Create Positional",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "NsFiEwfw",
+      "slug": "createpositional",
+      "versionId": "8EWTVx4x",
+      "versionNumber": "1.0.0+1.21.1",
+      "filename": "createpositional-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/NsFiEwfw/versions/8EWTVx4x/createpositional-1.0.0.jar",
+      "sha1": "6b12ec044894a0da145c3e9e7608393ffca2dcd7",
+      "sha512": "4566384df995a5ade88898496b537d0b580d37835923d812c3b0fe921929bb65d9ddcf37716e7996b65c5f0c38dbefa9b4ced0ef091b8d39e717ea7a7db6fc0e",
+      "fileSize": 20310
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}
