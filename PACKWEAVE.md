@@ -49,7 +49,7 @@
 - [Create: Tracks+](https://modrinth.com/project/create-tracks-plus) `1.0.5`
 - [Curios API](https://modrinth.com/project/curios) `9.6.1+1.21.1`
 - [Delight Lib](https://modrinth.com/project/delight-lib) `26.05.18-1.21-neoforge`
-- [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.4.1-1.21.1`
+- [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.5.0-1.21.1`
 - [DragonLib](https://modrinth.com/project/dragonlib) `3.1.0-beta.2+1.21.1-neoforge`
 - [Drive-By-Wire with Sable](https://modrinth.com/project/drive-by-wire-sable) `0.3.0`
 - [Drive-By-Wire:Typewriter](https://modrinth.com/project/drive-by-wiretypewriter) `1.2.0`
