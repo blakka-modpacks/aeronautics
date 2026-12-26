@@ -1277,6 +1277,10 @@
       "sha1": "7fe6ac9d6b6dddc4fb26a7d7c8751c9fa926a89c"
     },
     {
+      "path": "overrides/packweaver.jar",
+      "sha1": "1a353c36e230b309dfaa261e8f4f722275ca4892"
+    },
+    {
       "path": "overrides/servers.dat",
       "sha1": "f27d72f4fcbf513004545a9df1a42e46c0de7f9f"
     }
