@@ -14,7 +14,7 @@
     },
     {
       "path": "content/mods/amendments.json",
-      "sha1": "ae08be312745c4e77976295b8aa15da4365a6d72"
+      "sha1": "fb84bc50a4e08f925d9aa89e69d2e8660b5b2709"
     },
     {
       "path": "content/mods/appleskin.json",
@@ -26,7 +26,7 @@
     },
     {
       "path": "content/mods/better-block-entities.json",
-      "sha1": "b0ecdf5482e7f9b37eb54377f28501eb3c319728"
+      "sha1": "a7797869f040e15727c50280fc93488649ce0c09"
     },
     {
       "path": "content/mods/brewin-and-chewin.json",
@@ -98,7 +98,7 @@
     },
     {
       "path": "content/mods/create-deco.json",
-      "sha1": "4a67fcb34d95337dc9bf7634e5c92de94c5dc269"
+      "sha1": "1b1e2bb447e9d800a709db59bb573206050b090b"
     },
     {
       "path": "content/mods/create-design-n-decor.json",
@@ -170,7 +170,7 @@
     },
     {
       "path": "content/mods/dragonlib.json",
-      "sha1": "64eefb5800ba086f6316259e90e38f38dff17431"
+      "sha1": "a7ba77a8b22386858cd22ec6bd19434a8ff1e2fd"
     },
     {
       "path": "content/mods/drive-by-wire-sable.json",
@@ -234,7 +234,7 @@
     },
     {
       "path": "content/mods/immersive-paintings.json",
-      "sha1": "aa493003792606cdeec0ddabde61edfa28deee64"
+      "sha1": "cfbca79efc1146b430436f4d61cea6a410731ac8"
     },
     {
       "path": "content/mods/interiors.json",
@@ -266,7 +266,7 @@
     },
     {
       "path": "content/mods/mapsyncer-for-xaeroworldmap.json",
-      "sha1": "c70b3f68a9f46549534cf2c07d462427d223e8f5"
+      "sha1": "daa60c9a6901cf1f170fb88c48a48b3ccd7d9e3f"
     },
     {
       "path": "content/mods/mezzconfig.json",
@@ -278,11 +278,11 @@
     },
     {
       "path": "content/mods/modernfix.json",
-      "sha1": "b736badd55516e3e9c8e26f2e9110d658f362644"
+      "sha1": "57198dc31a878f5af99d07896ee0cdc0d9723f8f"
     },
     {
       "path": "content/mods/moonlight.json",
-      "sha1": "98d0d3312823ac1906be19151e04593e20dda35b"
+      "sha1": "f747e5872d08bec1dba404d66a30f6d459e4bfe5"
     },
     {
       "path": "content/mods/more-delight.json",
@@ -362,7 +362,7 @@
     },
     {
       "path": "content/mods/supplementaries.json",
-      "sha1": "02133c09d69dd860f1888e5f017fba6efc9f1d0b"
+      "sha1": "cd1cfc93814e338057a05e168c21164ebde03129"
     },
     {
       "path": "content/mods/terrablender.json",

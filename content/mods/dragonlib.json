@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "sbIsGaOV",
       "slug": "dragonlib",
-      "versionId": "GLpFIQD9",
-      "versionNumber": "3.1.0-beta.2+1.21.1-neoforge",
-      "filename": "dragonlib-3.1.0-beta.2+mc1.21.1-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/sbIsGaOV/versions/GLpFIQD9/dragonlib-3.1.0-beta.2%2Bmc1.21.1-neoforge.jar",
-      "sha1": "a71c9682b92b5170f527cc6cdb636397bf324b1d",
-      "sha512": "0345b052cc38f5e36e3a4fb174ff3a0350f28dcf0a36d88b436088cf2d46a3970c6e1fe82813acd62206cfc2710f9bd569781b78c25729dc8bc1e7793b8ec907",
-      "fileSize": 2944069
+      "versionId": "p6jSJvXh",
+      "versionNumber": "3.1.1+1.21.1-neoforge",
+      "filename": "dragonlib-3.1.1+mc1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/sbIsGaOV/versions/p6jSJvXh/dragonlib-3.1.1%2Bmc1.21.1-neoforge.jar",
+      "sha1": "a1b56f3f21b743a1151cd4209f34b4f70ba8bda8",
+      "sha512": "3d86ba475e42b74e8d96b9024963c9a71d26f4b3796a28ea338e15c525fc244c3632f202c2b7c5cf0576eadc24e858f0dc5fa8449191672c519f8388ee463658",
+      "fileSize": 3016367
     }
   },
   "dependents": [],

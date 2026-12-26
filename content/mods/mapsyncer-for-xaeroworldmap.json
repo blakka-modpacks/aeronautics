@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "AW5A8Q2T",
       "slug": "mapsyncer-for-xaeroworldmap",
-      "versionId": "Ch8qyGPb",
-      "versionNumber": "v1.0.5-neoforge-1.21",
-      "filename": "mapsyncer-1.0.5-neoforge-1.21.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/AW5A8Q2T/versions/Ch8qyGPb/mapsyncer-1.0.5-neoforge-1.21.jar",
-      "sha1": "485c05860a037e76bf143ffda9362de00b386ce0",
-      "sha512": "7ad0919d93bb184a87fec80fbf62d424890a8f756f0b9f6a52f7c2b91ff075e49c25fe80fd850762866cc4ae036a4c313b7a399d53711c194f2b40042323005b",
-      "fileSize": 625758
+      "versionId": "JUmTVuRo",
+      "versionNumber": "v1.0.6-neoforge-1.21",
+      "filename": "mapsyncer-1.0.6-neoforge-1.21.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/AW5A8Q2T/versions/JUmTVuRo/mapsyncer-1.0.6-neoforge-1.21.jar",
+      "sha1": "001135a45f14d3cea2cf42002b606b72aa7d14ce",
+      "sha512": "612df724727150c9dc926a1a6a20458c354308b3f6476b38e3c377503bf860ec9206f772bea8354d065e206e345f084ac8c008823e4f3ca024ad96256f66cae4",
+      "fileSize": 629392
     }
   },
   "dependents": [],
