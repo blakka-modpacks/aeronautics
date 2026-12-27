@@ -59,4 +59,6 @@ icon.png
 xaero/
 Xaero**
 
+!overrides/config/
+overrides/config/*
 !overrides/config/figura.json
