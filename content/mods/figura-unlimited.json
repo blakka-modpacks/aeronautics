@@ -1,0 +1,23 @@
+{
+  "name": "Figura: Unlimited",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "IS0XHHms",
+      "slug": "figura-unlimited",
+      "versionId": "Jv0rMtCo",
+      "versionNumber": "1.1.0",
+      "filename": "figura_unlimited-neoforge-1.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/IS0XHHms/versions/Jv0rMtCo/figura_unlimited-neoforge-1.1.0.jar",
+      "sha1": "8b55c71a893385e1500df26c3b4f71b91e5a0405",
+      "sha512": "cd84c8014df30ac7526e4aff08af5694c6ba3009af59f9362d759fdb92b09d614d145b3fb62cb7b49c2b4b676bd54f25652fcb2cda0d4bcbfa8825f31b9c7ca7",
+      "fileSize": 157374
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

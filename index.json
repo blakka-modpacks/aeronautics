@@ -217,6 +217,14 @@
       "sha1": "29f87c9a4280abe96b7c7266488d2d4cf323be15"
     },
     {
+      "path": "content/mods/figura-unlimited.json",
+      "sha1": "956aaef10f323f465983009326b6285684b3eb0e"
+    },
+    {
+      "path": "content/mods/figura.json",
+      "sha1": "ef6946ff267b14dc9cb89382b2819f3883e0118d"
+    },
+    {
       "path": "content/mods/fzzy-config.json",
       "sha1": "11807421ffcc6dd2032b60cf616247809838d793"
     },

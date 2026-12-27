@@ -1,6 +1,6 @@
 # aeronautics
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 96 mods
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 98 mods
 
 ## Contents
 
@@ -63,6 +63,8 @@
 - [Farmer's Delight](https://modrinth.com/project/farmers-delight) `1.21.1-1.3.4`
 - [Fast Noise](https://modrinth.com/project/zfastnoise) `1.0.13+1.21.1+neoforge`
 - [FerriteCore](https://modrinth.com/project/ferrite-core) `7.0.3-neoforge`
+- [Figura](https://modrinth.com/project/figura) `0.1.6+1.21.1`
+- [Figura: Unlimited](https://modrinth.com/project/figura-unlimited) `1.1.0`
 - [Fzzy Config](https://modrinth.com/project/fzzy-config) `0.7.7+fix1+1.21+neoforge`
 - [Geckolib](https://modrinth.com/project/geckolib) `4.9.6`
 - [ImmediatelyFast](https://modrinth.com/project/immediatelyfast) `1.6.15+1.21.1-neoforge`
