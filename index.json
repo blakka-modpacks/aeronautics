@@ -393,8 +393,12 @@
       "sha1": "757320931c822e7a1e38edb991436e7f96d9123a"
     },
     {
+      "path": "overrides/config/figura.json",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
       "path": "overrides/options.txt",
-      "sha1": "7fe6ac9d6b6dddc4fb26a7d7c8751c9fa926a89c"
+      "sha1": "7da81ccc6353db24b4b768cf7a9017d5b5ccb9a2"
     },
     {
       "path": "overrides/packweaver.jar",

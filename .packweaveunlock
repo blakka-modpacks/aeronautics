@@ -8,5 +8,5 @@
 # config/somemod/**
 # config/somemod.toml#client.fov
 # !config/somemod.toml#client.debug
-options.txt
 servers.dat
+options.txt

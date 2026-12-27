@@ -133,6 +133,8 @@ key_key.modernfix.config:key.keyboard.unknown
 key_simulated.keyinfo.rotate_mode:key.keyboard.tab
 key_simulated.keyinfo.scroll_up:key.keyboard.unknown
 key_simulated.keyinfo.scroll_down:key.keyboard.unknown
+key_railways.keyinfo.bogey_menu:key.keyboard.left.alt
+key_railways.keyinfo.cycle_menu:key.keyboard.left.alt
 key_supplementaries.keybind.quiver:key.keyboard.v
 key_key.curios.open.desc:key.keyboard.g
 key_key.createbigcannons.pitch_mode:key.keyboard.c
@@ -187,18 +189,6 @@ key_powergrid.keyinfo.place_trace:key.keyboard.t
 key_powergrid.keyinfo.delete_area:key.keyboard.d
 key_powergrid.keyinfo.pick_component:key.keyboard.s
 key_powergrid.keyinfo.switch_layer:key.keyboard.x
-key_key.push_to_talk:key.keyboard.unknown
-key_key.whisper:key.keyboard.unknown
-key_key.mute_microphone:key.keyboard.m
-key_key.disable_voice_chat:key.keyboard.n
-key_key.hide_icons:key.keyboard.h
-key_key.voice_chat:key.keyboard.v
-key_key.voice_chat_settings:key.keyboard.unknown
-key_key.voice_chat_group:key.keyboard.g
-key_key.voice_chat_toggle_recording:key.keyboard.unknown
-key_key.voice_chat_adjust_volumes:key.keyboard.unknown
-key_railways.keyinfo.bogey_menu:key.keyboard.left.alt
-key_railways.keyinfo.cycle_menu:key.keyboard.left.alt
 key_key.ponder.ponder:key.keyboard.w
 key_create.keyinfo.toolmenu:key.keyboard.left.alt
 key_create.keyinfo.toolbelt:key.keyboard.left.alt
