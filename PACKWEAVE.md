@@ -1,6 +1,6 @@
 # aeronautics
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 97 mods
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 96 mods
 
 ## Contents
 
@@ -89,7 +89,6 @@
 - [RunicLib](https://modrinth.com/project/runiclib) `5.0.7`
 - [Rustic Delight](https://modrinth.com/project/rustic-delight) `1.7.1`
 - [Sable](https://modrinth.com/project/sable) `2.0.6+mc1.21.1`
-- [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.22`
 - [Skull Graves](https://modrinth.com/project/skull-graves) `1.21.1-1.0.0-neoforge`
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.12-neoforge`
 - [Steam 'n' Rails Neoforge](https://modrinth.com/project/create-steam-n-rails-1.21.1) `0.2.1+neoforge-mc1.21.1`

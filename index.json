@@ -38,7 +38,7 @@
     },
     {
       "path": "content/mods/cloth-config.json",
-      "sha1": "68a8b99f099bef97a5b04e687c4f331ce3f84e05"
+      "sha1": "db54d545e073c1648a4133281070942fe5bc6ed2"
     },
     {
       "path": "content/mods/copycats-plus-aeronautics-weight.json",
@@ -337,10 +337,6 @@
       "sha1": "7051e8ffa7e304737a59dfe62b7ff0ff51ba6f3c"
     },
     {
-      "path": "content/mods/simple-voice-chat.json",
-      "sha1": "2da4c4ad4081e917adf50cae3c7e43b807a34273"
-    },
-    {
       "path": "content/mods/skull-graves.json",
       "sha1": "e820cf25422dbd8f2aac96752e7f4c03af87b4d0"
     },
@@ -398,7 +394,7 @@
     },
     {
       "path": "overrides/servers.dat",
-      "sha1": "f27d72f4fcbf513004545a9df1a42e46c0de7f9f"
+      "sha1": "a6672cd1b66083017e1c90a2c96930d61cca8d2a"
     }
   ]
 }
